@@ -1,0 +1,38 @@
+{
+    "name": "odin-webpack-master",
+    "version": "1.0.0",
+    "description": "Plantilla maestra para proyectos The Odin Project - Incluye todo lo necesario",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "webpack serve --mode=development --open",
+        "build": "webpack --mode=production",
+        "build:dev": "webpack --mode=development",
+        "dev": "webpack --mode=development --watch",
+        "deploy": "npm run build && echo '✅ Build listo para GitHub Pages'",
+        "clean": "rm -rf dist",
+        "analyze": "webpack-bundle-analyzer dist/js/main.*.js",
+        "lint": "eslint src/**/*.js",
+        "lint:fix": "eslint src/**/*.js --fix"
+    },
+    "keywords": [
+        "webpack",
+        "template",
+        "odin-project",
+        "javascript",
+        "spa",
+        "responsive",
+        "css-variables"
+    ],
+    "author": "Ayfos",
+    "license": "MIT",
+    "devDependencies": {
+        "css-loader": "^6.8.1",
+        "html-webpack-plugin": "^5.5.3",
+        "style-loader": "^3.3.3",
+        "webpack": "^5.88.2",
+        "webpack-cli": "^5.1.4",
+        "webpack-dev-server": "^4.15.1",
+        "webpack-bundle-analyzer": "^4.9.0",
+        "eslint": "^8.45.0"
+    }
+}

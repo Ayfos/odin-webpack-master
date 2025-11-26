@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= htmlWebpackPlugin.options.title %>
+    </title>
+
+    <!-- Meta Tags SEO -->
+    <meta name="description" content="<%= htmlWebpackPlugin.options.description %>">
+    <meta name="author" content="<%= htmlWebpackPlugin.options.templateParameters.author %>">
+    <meta name="keywords" content="web, javascript, proyecto, the odin project">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="<%= htmlWebpackPlugin.options.title %>">
+    <meta property="og:description" content="<%= htmlWebpackPlugin.options.description %>">
+    <meta property="og:type" content="website">
+    <!-- <meta property="og:image" content="/assets/images/og-image.jpg"> -->
+
+    <!-- Favicon -->
+    <!-- <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico"> -->
+
+    <!-- Preload crítico -->
+    <!-- <link rel="preload" href="/assets/fonts/main-font.woff2" as="font" type="font/woff2" crossorigin> -->
+</head>
+
+<body>
+    <!-- Header base con navegación -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="#home">MiProyecto</a>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Acerca</a></li>
+                <li><a href="#projects" class="nav-link">Proyectos</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="content" class="main-content">
+        <div class="loading">
+            <div class="spinner"></div>
+            <h1>🚀 Cargando proyecto...</h1>
+            <p>Plantilla Odin Master inicializando</p>
+        </div>
+    </main>
+
+    <!-- Footer base -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; <%= htmlWebpackPlugin.options.templateParameters.year %> The Odin Project. Hecho con 💙 y Webpack.
+            </p>
+            <div class="footer-links">
+                <a href="#privacy">Privacidad</a>
+                <a href="#terms">Términos</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts se inyectan automáticamente aquí -->
+</body>
+
+</html>
